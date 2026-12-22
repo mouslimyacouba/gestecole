@@ -1,0 +1,13 @@
+# Fichiers compilés par Python
+__pycache__/
+*.pyc
+
+# Environnement virtuel
+.venv/
+
+# Secrets (mots de passe, clés)
+.env
+
+# Base de données locale
+*.sqlite3
+*.db
